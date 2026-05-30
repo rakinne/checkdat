@@ -1,0 +1,28 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.app.json && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc",
+    "typecheck:app": "tsc -p tsconfig.app.json",
+    "migrate": "supabase db push",
+    "doctor": "node --env-file=.env.local node_modules/@kravalabs/api-client/dist/cli.js doctor",
+    "chat": "node --env-file=.env.local --experimental-strip-types chat.ts",
+    "start": "node --env-file=.env.local app.js"
+  },
+  "dependencies": {
+    "@kravalabs/api-client": "^0.2.0",
+    "@supabase/supabase-js": "^2.106.2",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.2.0",
+    "typescript": "^6.0.3",
+    "vite": "^7.3.3"
+  }
+}
